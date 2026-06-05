@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\myfile\\code-learning\\ThredTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|D:\\myfile\\code-learning\\ThredTree\\BST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|solutionrelative:BST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|D:\\myfile\\code-learning\\ThredTree\\BST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|solutionrelative:BST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|D:\\myfile\\code-learning\\ThredTree\\ThreadTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|solutionrelative:ThreadTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|D:\\myfile\\code-learning\\ThredTree\\ThreadTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|solutionrelative:ThreadTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|D:\\myfile\\code-learning\\ThredTree\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A9AFD920-0D2E-4266-BABE-BBA27F7305F8}|ThredTree.vcxproj|solutionrelative:\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BST.cpp",
+              "DocumentMoniker": "D:\\myfile\\code-learning\\ThredTree\\BST.cpp",
+              "RelativeDocumentMoniker": "BST.cpp",
+              "ToolTip": "D:\\myfile\\code-learning\\ThredTree\\BST.cpp",
+              "RelativeToolTip": "BST.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T09:40:29.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BST.h",
+              "DocumentMoniker": "D:\\myfile\\code-learning\\ThredTree\\BST.h",
+              "RelativeDocumentMoniker": "BST.h",
+              "ToolTip": "D:\\myfile\\code-learning\\ThredTree\\BST.h",
+              "RelativeToolTip": "BST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T09:35:39.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThreadTree.h",
+              "DocumentMoniker": "D:\\myfile\\code-learning\\ThredTree\\ThreadTree.h",
+              "RelativeDocumentMoniker": "ThreadTree.h",
+              "ToolTip": "D:\\myfile\\code-learning\\ThredTree\\ThreadTree.h",
+              "RelativeToolTip": "ThreadTree.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T09:31:48.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThreadTree.cpp",
+              "DocumentMoniker": "D:\\myfile\\code-learning\\ThredTree\\ThreadTree.cpp",
+              "RelativeDocumentMoniker": "ThreadTree.cpp",
+              "ToolTip": "D:\\myfile\\code-learning\\ThredTree\\ThreadTree.cpp",
+              "RelativeToolTip": "ThreadTree.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T09:30:24.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "D:\\myfile\\code-learning\\ThredTree\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "\u6E90.cpp",
+              "ToolTip": "D:\\myfile\\code-learning\\ThredTree\\\u6E90.cpp",
+              "RelativeToolTip": "\u6E90.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-01T08:10:31.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

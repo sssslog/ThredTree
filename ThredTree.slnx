@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ThredTree.vcxproj" Id="a9afd920-0d2e-4266-babe-bba27f7305f8" />
+</Solution>
